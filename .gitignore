@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Eclipse build output
+bin/
+
+# Compiled Java files
+*.class
+
+# Logs
+*.log
+
+# IDE files from other editors
+.idea/
+*.iml
+.vscode/
+
+# Temporary files
+*.tmp
+*.swp
